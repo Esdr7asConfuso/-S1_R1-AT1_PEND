@@ -1,0 +1,113 @@
+<!doctype html>
+<!-- Define que o documento é HTML5 -->
+
+<html lang="pt-br">
+<!-- Início do HTML e define o idioma como português do Brasil -->
+
+  <head>
+    <meta charset="UTF-8" />
+    <!-- Define a codificação de caracteres para UTF-8 -->
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <!-- Faz o site se adaptar corretamente a dispositivos móveis -->
+
+    <title>Rápido & Seguro Logística - Login</title>
+    <!-- Título que aparece na aba do navegador -->
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"rel="styleshee" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <!-- Importa o CSS do Bootstrap 5 para estilização -->
+  </head>
+
+  <body class="bg-white text-dark">
+  <!-- A página será com fundo branco e texto escuro -->
+
+    <!-- Barra de navegação superior -->
+    <nav class="navbar navbar-dark bg-dark">
+      <!-- navbar escuro -->
+
+      <div class="container">
+        <!-- Centralização do conteúdo -->
+
+        <a href="#" class="navbar-brand d-flex align-items-center">
+          <!-- Marca da empresa -->
+
+          <img src="./Gemini_Generated_Image_mozylsmozylsmozy.png" 
+               width="40" 
+               class="me-2" 
+               alt="Logo">
+          <!-- Imagem do logo  -->
+
+          Rápido & Seguro Logística
+          <!-- Nome da empresa -->
+
+        </a>
+      </div>
+    </nav>
+
+    <!-- Conteúdo principal -->
+    <main class="container mt-5">
+      <!-- A margem superior -->
+
+      <div class="card col-12 col-sm-8 col-md-6 col-lg-4 mx-auto bg-secondary text-light">
+        <!-- Central e responsivo -->
+        <!--ele vai mostrar a tela cheia no mobile e diminuir conforme a diminuição da tela -->
+
+        <div class="card-body">
+          <!-- Corpo do card -->
+
+          <h5 class="text-center mb-4">Login</h5>
+          <!-- Título centralizado -->
+
+          <form>
+            <!-- Formulário de login -->
+
+            <div class="mb-3">
+              <!-- Campo de E-mail com margem inferior -->
+
+              <label class="form-label">E-mail</label>
+              <!-- Rótulo do campo -->
+
+              <input type="email" 
+                     class="form-control" 
+                     placeholder="insira seu E-mail" 
+                     required>
+              <!-- Campo de email com validação obrigatória -->
+            </div>
+
+            <div class="mb-3">
+              <!-- Campo de Senha -->
+
+              <label class="form-label">Senha</label>
+
+              <input type="password" 
+                     class="form-control" 
+                     placeholder="Insira sua Senha" 
+                     required>
+              <!-- Campo de senha obrigatório -->
+            </div>
+
+            <button type="submit" class="btn btn-dark w-100">
+              Entrar
+            </button>
+            <!-- Botão de envio ocupando 100% da largura -->
+
+            <div class="text-center mt-3">
+              <!-- Link centralizado abaixo do botão -->
+
+              <!-- Aqui existe um pequeno erro: há uma tag dentro de outra -->
+              <a href="#" class="text-decoration-none text-light">
+                <a href="#" class="forgot-password">Esqueci minha senha</a>
+              </a>
+              <!-- O correto seria manter apenas uma tag  -->
+            </div>
+
+          </form>
+        </div>
+      </div>
+    </main>
+
+    <!-- Script do Bootstrap -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+
+  </body>
+</html>
